@@ -1,6 +1,6 @@
 # Eq.Bot: Model-Agnostic Canonicalization for Equivariant Robotic Manipulation
 
-This package provides the core implementation of **Eq.Bot**, a model-agnostic framework for geometrically consistent robotic manipulation. Eq.Bot uses a shared learned frame for observation canonicalization and representation-specific action recovery, preserving the architecture and native action interface of existing CNN- and Transformer-based policies.
+This package provides the core implementation of **Eq.Bot**, a model-agnostic framework for geometrically consistent robotic manipulation. Eq.Bot uses a shared learned frame for observation canonicalization and representation-specific action recovery, while preserving the architecture and native action presentation interface of existing CNN- and Transformer-based policies.
 
 ## Overview
 
